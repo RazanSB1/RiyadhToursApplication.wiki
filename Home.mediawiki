@@ -1,0 +1,9 @@
+Welcome to the RiyadhToursApplication wiki!
+
+This project was created using Flutter in Android Studio and Dart programming language. It is designed to be downloaded on both iOS and Android platforms and can be accessed in both Arabic and English languages. Firebase was used as the database.
+
+The project idea is to provide a tourism service in Riyadh city, showcasing historical and modern landmarks, as well as restaurants, with attached images, descriptions, links, ticket prices if available, and contact numbers. Users can create their own tourist itinerary by specifying the number of days of their stay, and the plan is automatically generated for them.
+
+The app includes a dedicated services page where popular apps that can assist users are displayed. Clicking on them opens the respective app or website for the requested service, such as food delivery services, hospitals, emergency numbers, car rentals, and more. There is also a help section containing answers to frequently asked questions.
+
+Finally, the app provides a user profile page where users can input, delete, or edit their personal information.
